@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Tarot Sanctuary</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+Entrance Animation
+========================= -->
+
+
+<div class="entrance-screen">
+
+    <div class="entrance-symbol">
+        ☾
+    </div>
+
+    <p>
+        ENTERING THE TAROT SANCTUARY
+    </p>
+
+</div>
+
+
+
+<!-- Background Effects -->
+
+<div id="stars"></div>
+
+<div class="cursor-light"></div>
+
+<div class="magic-particles"></div>
+
+
+
+
+
+<!-- =========================
+Navigation
+========================= -->
+
+
+<header class="navbar">
+
+
+<div class="logo">
+
+✦ TAROT SANCTUARY
+
+</div>
+
+
+<nav>
+
+<a href="#home">
+Home
+</a>
+
+
+<a href="#explore">
+Explore
+</a>
+
+
+<a href="#three-card">
+Journey
+</a>
+
+
+<a href="#gallery">
+Archive
+</a>
+
+
+<a href="#journey">
+My Path
+</a>
+
+
+<a href="#about">
+About
+</a>
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- =========================
+Landing Page
+========================= -->
+
+
+<section id="home" class="hero">
+
+
+<div class="moon-glow"></div>
+
+
+
+<div class="hero-content">
+
+
+
+<div class="tarot-floating">
+
+
+<div class="tarot-card">
+
+
+<div class="card-back">
+
+
+<div class="card-symbol">
+
+☾
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<h1>
+
+Discover Your Inner Path
+
+</h1>
+
+
+
+<h2>
+
+Every card tells a story.
+
+</h2>
+
+
+
+<p>
+
+每一张牌，都隐藏着一个故事。
+
+</p>
+
+
+
+
+<button class="start-btn">
+
+Begin Your Journey
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+Single Card Exploration
+========================= -->
+
+
+<section id="explore" class="section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Tarot Exploration
+
+</h2>
+
+
+<p>
+
+A symbolic journey through the cards
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="draw-container">
+
+
+
+<div class="deck">
+
+
+<div class="floating-card"></div>
+
+<div class="floating-card"></div>
+
+<div class="floating-card"></div>
+
+
+</div>
+
+
+
+
+<button class="draw-btn">
+
+Draw A Card
+
+</button>
+
+
+
+
+
+<div class="single-result hidden">
+
+
+<div class="result-card">
+
+
+<img id="result-image">
+
+
+</div>
+
+
+
+<h2 id="result-name">
+
+</h2>
+
+
+<p id="result-keyword">
+
+</p>
+
+
+<p id="result-description">
+
+</p>
+
+
+
+<button id="favorite-btn">
+
+Add To Collection
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+Three Card Journey
+========================= -->
+
+
+<section id="three-card" class="section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Three Card Journey
+
+</h2>
+
+
+<p>
+
+Past · Present · Future
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="three-layout">
+
+
+
+<div class="story-card">
+
+
+<h3>
+Past
+</h3>
+
+
+<div class="three-card">
+
+
+<div class="three-inner">
+
+
+<div class="three-front">
+
+☾
+
+</div>
+
+
+<div class="three-back">
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="story-card">
+
+
+<h3>
+Present
+</h3>
+
+
+<div class="three-card">
+
+
+<div class="three-inner">
+
+
+<div class="three-front">
+
+☾
+
+</div>
+
+
+<div class="three-back">
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="story-card">
+
+
+<h3>
+Future
+</h3>
+
+
+<div class="three-card">
+
+
+<div class="three-inner">
+
+
+<div class="three-front">
+
+☾
+
+</div>
+
+
+<div class="three-back">
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+<button class="three-draw-btn">
+
+Reveal Your Journey
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+Tarot Archive
+========================= -->
+
+
+<section id="gallery" class="section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+Tarot Archive
+
+</h2>
+
+
+<p>
+
+78 symbolic cards collection
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="filter-bar">
+
+
+<button data-filter="all">
+
+All
+
+</button>
+
+
+
+<button data-filter="Major Arcana">
+
+Major Arcana
+
+</button>
+
+
+
+<button data-filter="Minor Arcana">
+
+Minor Arcana
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="card-grid">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+My Journey
+========================= -->
+
+
+<section id="journey" class="section">
+
+
+<div class="section-title">
+
+
+<h2>
+
+My Tarot Journey
+
+</h2>
+
+
+<p>
+
+Your personal discoveries
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="journey-box">
+
+
+
+<div class="journey-column">
+
+
+<h3>
+
+Favorites
+
+</h3>
+
+
+<div id="favorite-list">
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="journey-column">
+
+
+<h3>
+
+History
+
+</h3>
+
+
+<div id="history-list">
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+About Tarot
+========================= -->
+
+
+<section id="about" class="section">
+
+
+<div class="ancient-book">
+
+
+
+<h2>
+
+The Wisdom Of Tarot
+
+</h2>
+
+
+
+
+<p>
+
+Tarot is a symbolic card system originating from Europe.
+It is used here as a visual language for reflection,
+storytelling and personal exploration.
+
+</p>
+
+
+
+
+
+<h3>
+
+Major Arcana
+
+</h3>
+
+
+<p>
+
+22 cards representing archetypes and major themes.
+
+</p>
+
+
+
+
+
+<h3>
+
+Minor Arcana
+
+</h3>
+
+
+<p>
+
+56 cards divided into four suits:
+
+<br><br>
+
+Wands · Cups · Swords · Pentacles
+
+</p>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+Card Detail Modal
+========================= -->
+
+
+<div class="card-modal">
+
+
+<div class="modal-content">
+
+
+
+<button class="close-modal">
+
+×
+
+</button>
+
+
+
+
+<div class="modal-card">
+
+
+<img id="modal-image">
+
+
+</div>
+
+
+
+
+
+
+<div class="modal-info">
+
+
+<h2 id="modal-title">
+
+</h2>
+
+
+<h3 id="modal-cn">
+
+</h3>
+
+
+
+<p id="modal-symbol">
+
+</p>
+
+
+
+
+<h4>
+
+Upright
+
+</h4>
+
+
+<p id="modal-up">
+
+</p>
+
+
+
+
+
+<h4>
+
+Reversed
+
+</h4>
+
+
+<p id="modal-down">
+
+</p>
+
+
+
+
+<button id="modal-favorite">
+
+Add To Collection
+
+</button>
+
+
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<footer>
+
+Digital Tarot Sanctuary © 2026
+
+</footer>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
